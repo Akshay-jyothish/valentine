@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to right, #ffafbd, #ffc3a0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.slide-img {
+    width: 200px;
+    border-radius: 20px;
+    margin: 15px 0;
+}
+
+.love-text {
+    color: #555;
+}
